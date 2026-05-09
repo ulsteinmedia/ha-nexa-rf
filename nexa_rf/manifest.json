@@ -1,0 +1,13 @@
+{
+  "domain": "nexa_rf",
+  "name": "Nexa RF",
+  "codeowners": ["@benjaminulstein"],
+  "config_flow": true,
+  "dependencies": ["radio_frequency"],
+  "documentation": "https://github.com/benjaminulstein/ha-nexa-rf",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/benjaminulstein/ha-nexa-rf/issues",
+  "requirements": ["rf-protocols==2.2.0"],
+  "version": "0.1.0"
+}

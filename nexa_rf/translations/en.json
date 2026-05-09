@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add Nexa RF switch",
+        "description": "Create a Nexa 433 MHz transmitter code. Put the Nexa receiver in learning mode, then press the Learn button after setup.",
+        "data": {
+          "name": "Name",
+          "transmitter": "RF transmitters",
+          "transmitter_delay": "Delay between transmitters",
+          "sender_id": "Nexa sender ID",
+          "channel": "Channel",
+          "unit": "Unit"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Sender ID must be 26 bits, and channel/unit must be 2 bits each.",
+      "invalid_delay": "Delay must be between 0 and 5 seconds.",
+      "invalid_transmitters": "Select at least one available RF transmitter.",
+      "unknown_transmitter": "The selected RF transmitter is no longer available."
+    },
+    "abort": {
+      "already_configured": "This Nexa RF switch is already configured.",
+      "no_transmitters": "No RF transmitters are available.",
+      "no_compatible_transmitters": "No compatible 433.92 MHz OOK RF transmitters are available."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Nexa RF options",
+        "data": {
+          "transmitter": "RF transmitters",
+          "transmitter_delay": "Delay between transmitters"
+        }
+      }
+    },
+    "error": {
+      "invalid_delay": "Delay must be between 0 and 5 seconds.",
+      "invalid_transmitters": "Select at least one available RF transmitter.",
+      "unknown_transmitter": "The selected RF transmitter is no longer available."
+    }
+  }
+}
